@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VPN Test Tool</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>VPN Test Tool</h1>
+    <p>Check if your VPN is protecting your identity</p>
+  </header>
+
+  <main>
+    <section id="ip-info">
+      <h2>Your IP Info</h2>
+      <pre id="ip-data">Loading...</pre>
+    </section>
+
+    <section id="webrtc-info">
+      <h2>WebRTC Leak Test</h2>
+      <pre id="webrtc-data">Checking...</pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 VPN Tester</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
